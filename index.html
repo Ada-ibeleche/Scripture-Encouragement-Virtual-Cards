@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bible Verse Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cookie&display=swap" rel="stylesheet">
+<link rel="icon" type="image/jpg" href="1200x630wa.jpg" />
+</head>
+  <body>
+    <h1>Scripture Encouragement</h1>
+    <p id="myP2">
+      A simple web app where a user clicks the button that they are in need of :
+       <b>"Strength"</b>, <b>"Peace"</b>, <b>"Hope"</b>, <b>"Wisdom"</b> <br> <br>and the app gives them a
+      matching Bible verse that offers encouragement or guidance.
+    </p>
+
+    <p id="para">Choose from the following catergories:</p>
+    <ul>
+      <li>Strength</li>
+      <li>Peace</li>
+      <li>Hope</li>
+      <li>Wisdom</li>
+    </ul>
+
+    <h3>What are you in need of today?</h4>
+    
+      <div id="buttons1">
+      <button type="button"  class="buttons"    id="b1" onclick="document.getElementById(`myP`).innerHTML = `I can do all things through Christ who strengthens me. Philippians 4:13`">Strength</button>
+<button type="button"   class="buttons"  id="b2"  onclick="document.getElementById(`myP`).innerHTML = `You will keep in perfect peace those whose minds are steadfast,because they trust in you. Isaiah 26:3`" >Peace</button>
+<button type="button"   class="buttons"  id="b3" onclick="document.getElementById(`myP`).innerHTML = `May the God of hope fill you with all joy and peace in believing,that you may abound in hope by the power of the Holy Spirit. Romans 15:13`">Hope</button>
+<button type="button"  class="buttons"   id="b4"  onclick="document.getElementById(`myP`).innerHTML = `For the Lord gives wisdom;from his mouth come knowledge and understanding. Proverbs 2:6`" >Wisdom</button>
+    </div>
+    <div id="card">
+      <h2>Encouraging Word</h2>
+      <p id="myP"></p>
+    </div><br>
+
+    <script src="index.js"></script>
+  </body>
+
+</html>

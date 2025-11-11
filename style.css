@@ -1,0 +1,100 @@
+/*body {
+  background-image: url(background\ image.jpg);
+  background-repeat: no-repeat;
+  background-position: fixed;
+  background-size: cover;
+}
+*/
+body {
+  background-color: rgb(156, 96, 136);
+}
+h1 {
+  text-align: center;
+  font-family: cookie;
+  font-size: 70px;
+  color: bisque;
+}
+#myP2 {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-size: 20px;
+}
+
+h3 {
+  font-size: 25px;
+}
+li {
+  font-size: 20px;
+}
+#card {
+  background-color: bisque;
+  height: 400px;
+  width: 600px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+#input {
+  margin: auto;
+  padding-left: 50px;
+}
+p {
+  font-style: italic;
+  font-family: Arial, Helvetica, sans-serif;
+}
+h2 {
+  font-family: cookie;
+  text-align: center;
+  padding: 4px;
+  font-size: 40px;
+}
+
+h3 {
+  text-align: center;
+}
+
+#para {
+  text-align: center;
+}
+
+ul {
+  text-align: center;
+  list-style-type: none;
+}
+
+form {
+  align-content: center;
+  padding-left: 575px;
+}
+
+p {
+  text-align: center;
+}
+
+#myP {
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 20px;
+}
+
+.buttons {
+  font-size: 30px;
+  padding: 15px;
+  border-radius: 5px;
+  margin-left: 140px;
+}
+
+#b1 {
+  background-color: rgb(243, 150, 150);
+}
+
+#b2 {
+  background-color: rgb(26, 165, 230);
+}
+
+#b3 {
+  background-color: rgb(248, 161, 30);
+}
+
+#b4 {
+  background-color: rgb(16, 202, 16);
+}
